@@ -1,0 +1,15 @@
+[audit]
+ports = [22, 80, 443, 8080]
+required_open = [443]
+required_closed = [8080]
+timeout = 2.0
+http_port = 443
+http_tls = true
+http_statuses = [200]
+http_path = "/"
+tls_port = 443
+expiry_days = 30
+ping = false
+nmap = false
+origin = "preencher-origem-da-sondagem"
+fail_on = "warning"

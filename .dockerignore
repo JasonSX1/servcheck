@@ -1,0 +1,12 @@
+**
+!pyproject.toml
+!uv.lock
+!src/
+!src/**
+!tests/
+!tests/**
+!lab/
+!lab/Dockerfile
+!lab/server.py
+**/__pycache__
+**/*.pyc

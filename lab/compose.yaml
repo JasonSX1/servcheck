@@ -1,0 +1,30 @@
+name: servcheck-lab
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: lab/Dockerfile
+      target: backend
+    ports:
+      - "127.0.0.1:18088:8080"
+  npm:
+    image: jc21/nginx-proxy-manager:2.15.1
+    ports:
+      - "127.0.0.1:18080:80"
+      - "127.0.0.1:18081:81"
+      - "127.0.0.1:18443:443"
+    environment:
+      INITIAL_ADMIN_EMAIL: "operator@servcheck.invalid"
+      INITIAL_ADMIN_PASSWORD: "${SERVCHECK_LAB_PASSWORD:?Configure a senha temporária do laboratório}"
+    volumes:
+      - npm-data:/data
+      - npm-certificates:/etc/letsencrypt
+  tests:
+    build:
+      context: ..
+      dockerfile: lab/Dockerfile
+      target: runner
+    profiles: [tests]
+volumes:
+  npm-data:
+  npm-certificates:

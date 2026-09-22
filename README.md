@@ -1,6 +1,6 @@
 # servcheck
 
-CLI do TCC de Geison Ferreira (IFBA): diagnóstico de serviços web, relatórios reproduzíveis e mudanças explícitas de proxy. Versão local `0.1.0`. Sem publicação ou implantação institucional em 2026-09-21.
+CLI do TCC de Geison Ferreira (IFBA): diagnóstico de serviços web, relatórios reproduzíveis e mudanças explícitas de proxy. Versão local `0.1.0`. Sem publicação ou implantação institucional em 2026-09-22.
 
 ## Executar no desenvolvimento
 

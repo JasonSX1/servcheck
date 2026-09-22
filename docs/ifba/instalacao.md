@@ -1,6 +1,6 @@
 # Instalação do servcheck 0.1.0
 
-Documento preparado em 2026-09-21. O pacote é local e não autoriza implantação. Preencher `inventario.md`, escolher janela/responsável e ensaiar recuperação antes de alterar o IFBA. A CLI executa sob demanda e não requer daemon, canal de mensagens, job ou serviço web permanente.
+Documento atualizado em 2026-09-22. O pacote é local e não autoriza implantação. Preencher `inventario.md`, escolher janela/responsável e ensaiar recuperação antes de alterar o IFBA. A CLI executa sob demanda e não requer daemon, canal de mensagens, job ou serviço web permanente.
 
 ## Pacote
 

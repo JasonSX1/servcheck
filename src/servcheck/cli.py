@@ -1,7 +1,12 @@
 import functools
 import json
+import sys
 from pathlib import Path
 from typing import Annotated
+
+if sys.platform == "win32" and hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
 import typer
 from rich.console import Console

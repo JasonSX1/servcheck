@@ -6,8 +6,21 @@ build-backend = "hatchling.build"
 name = "servcheck"
 version = "0.1.0"
 description = "Diagnóstico verificável de serviços web e preparação de mudanças de proxy"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Geison Ferreira", email = "geisonyt3@gmail.com" }]
 requires-python = ">=3.12"
 dependencies = ["typer==0.24.1", "rich==14.3.3"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: System :: Monitoring",
+]
+
+[project.urls]
+Homepage = "https://github.com/JasonSX1/servcheck"
+Repository = "https://github.com/JasonSX1/servcheck"
 
 [project.scripts]
 servcheck = "servcheck.cli:app"
